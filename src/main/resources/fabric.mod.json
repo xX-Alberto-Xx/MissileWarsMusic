@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "mwmusic",
+	"version": "${version}",
+	"name": "Missile Wars Music",
+	"description": "Adds the ability to enhance Missile Wars with music and sound effects from a custom resource pack, in a way that adapts the music based on whether the match is about to start, is running or has ended.",
+	"authors": [
+		"xX_Alberto_Xx"
+	],
+	"license": "GPL-3.0-only",
+	"icon": "assets/mwmusic/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"org.missilewars.music.MWMusicMod"
+		]
+	},
+	"mixins": [
+		{
+			"config": "mwmusic.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"java": ">=21",
+		"fabric-registry-sync-v0": "*"
+	}
+}

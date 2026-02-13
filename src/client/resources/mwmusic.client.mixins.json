@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "org.missilewars.music.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ChatListenerMixin",
+		"MusicMixin",
+		"SoundsCheckMixin",
+		"TitleListenerMixin",
+		"WorldCheckMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
